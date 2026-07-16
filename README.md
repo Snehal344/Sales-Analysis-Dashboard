@@ -28,4 +28,9 @@ This Power BI dashboard analyzes sales performance through key metrics like sale
 14.	Which city generates the highest sales?
 15.	How does sales performance vary across different years?
 
+Dashboard interaction - <a href="https://github.com/Snehal344/Sales-Analysis-Dashboard/blob/main/Screenshot%20(208).png">View dashboard 1</a>
+
+<a href="https://github.com/Snehal344/Sales-Analysis-Dashboard/blob/main/Screenshot%20(209).png">View Dashboard 2</a>
+
+<a href="https://github.com/Snehal344/Sales-Analysis-Dashboard/blob/main/Screenshot%20(210).png">View Dashboard 3</a>
     
