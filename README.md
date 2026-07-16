@@ -35,13 +35,65 @@ Dashboard interaction - <a href="https://github.com/Snehal344/Sales-Analysis-Das
 <a href="https://github.com/Snehal344/Sales-Analysis-Dashboard/blob/main/Screenshot%20(210).png">View Dashboard 3</a>
 
 # Project Process
-1.	Imported Excel dataset into Power BI. 
-2.	Cleaned and transformed data using Power Query. 
-3.	Removed duplicate records and handled data formatting. 
-4.	Created DAX measures for KPIs. 
-5.	Built interactive dashboards with slicers. 
-6.	Analyzed trends using charts and KPIs. 
-7.	Generated business insights for decision-making.
+## Step 1 – Data Collection
+Imported Excel sales dataset into Power BI.
+
+## Step 2 – Data Cleaning (Power Query)
+1.	Removed duplicate records 
+2.	Checked missing values 
+3.	Changed data types 
+4.	Split customer names 
+5.	Created Sales Tax column 
+6.	Filtered 2019 orders 
+7.	Created Sales Category 
+8.	Created running totals 
+9.	Grouped yearly sales 
+
+## Step 3 – Data Modeling
+Created relationships between tables.
+Built DAX measures:
+1.	Total Sales 
+2.	Total Profit 
+3.	Total Quantity 
+4.	Profit Margin 
+5.	Average Sales 
+6.	Running Total 
+7.	Sales Tax 
+8.	Top Customers 
+9.	YOY Sales Growth 
+
+## Step 4 – Dashboard Development
+Developed three interactive dashboards.
+
+Dashboard 1
+Sales Overview
+
+Dashboard 2
+Advanced Sales Insights
+
+Dashboard 3
+Sales Performance & Power Query Analysis
+
+## Step 5 – Visualization
+Used
+•	1.	Cards 
+2.	Bar Charts 
+3.	Column Charts 
+4.	Line Charts 
+5.	Pie Charts 
+6.	Scatter Plot 
+7.	Donut Chart 
+8.	Maps 
+9.	Slicers 
+
+## Step 6 – Dashboard Interaction
+Implemented Slicer
+1.	Year Filter 
+2.	Category Filter 
+3.	Region Filter 
+4.	Segment Filter 
+
+# Dashboard
 
 # Dashboard 1
 <img width="1309" height="730" alt="Screenshot (208)" src="https://github.com/user-attachments/assets/1589e108-5c01-4477-a691-07131e158032" />
